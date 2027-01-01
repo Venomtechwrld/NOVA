@@ -1,0 +1,6 @@
+[phases.setup]
+# Node 20.3 or newer, plus ffmpeg for audio/video commands.
+nixPkgs = ['nodejs_22', 'ffmpeg']
+
+[start]
+cmd = 'node index.js'

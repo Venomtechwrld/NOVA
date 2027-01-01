@@ -1,0 +1,11 @@
+node_modules/
+.env
+session/
+data/*.json
+data/menu-picture.*
+!data/.gitkeep
+*.log
+*.zip
+.nova-update/
+*.nova-new
+index.js.before-update

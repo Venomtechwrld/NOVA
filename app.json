@@ -1,0 +1,27 @@
+{
+  "name": "NOVA WhatsApp Bot",
+  "description": "NOVA WhatsApp Bot by VENOM TECH WRLD",
+  "repository": "https://github.com/Venomtechwrld/NOVA",
+  "logo": "https://raw.githubusercontent.com/Venomtechwrld/NOVA/main/assets/nova-logo.png",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "nova"
+  ],
+  "env": {
+    "SESSION_ID": {
+      "description": "Get it from https://novapair.duckdns.org",
+      "required": false
+    },
+    "OWNER_NUMBER": {
+      "description": "Your WhatsApp number with country code, digits only",
+      "required": false
+    }
+  },
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "eco"
+    }
+  }
+}

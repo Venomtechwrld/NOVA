@@ -1,0 +1,13 @@
+services:
+  nova:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    # Keep config, settings, session and installed plugins across
+    # rebuilds. Without these volumes they are lost on redeploy.
+    volumes:
+      - ./config.js:/app/config.js
+      - ./data:/app/data
+      - ./session:/app/session
+      - ./plugins:/app/plugins

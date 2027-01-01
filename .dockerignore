@@ -1,0 +1,9 @@
+.env
+session/
+data/*.json
+data/menu-picture.jpg
+node_modules/
+test/
+scripts/
+*.log
+*.zip
