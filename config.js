@@ -13,7 +13,7 @@ module.exports = {
   // SESSION_ID value is ignored — leave this blank to use that one.
   sessionId: '',
   botName: 'NOVA', // change it here, or send .setbotname Your Name — it changes everywhere
-  logoUrl: 'https://novapair.duckdns.org/assets/nova-logo.jpg', // paste your own image link, or reply to an image with .setmenupic
+  logoUrl: 'https://files.catbox.moe/4mok15.jpg', // paste your own image link, or reply to an image with .setmenupic
   menuCaption: '',            // leave empty for the standard menu
   menuStyle: 'full',          // full or short
   updateUrl: 'https://github.com/Venomtechwrld/NOVA/archive/refs/heads/main.zip', // official Nova update file for .update
@@ -54,6 +54,7 @@ module.exports = {
   autoBioTemplate: '',        // empty uses "{bot} • {time} • {owner}"; placeholders: {time} {date} {day} {bot} {owner} {uptime} {commands}
   chatbot: false,             // chat replies on/off by default — even on, Nova chats only when called directly, mentioned, or replying to Nova's question (.chatbot on/off per chat)
   guide: true,                // Siri tasks: call Nova directly — "Nova play a song", "Hey Nova ...", "Hi Nova ..."
+  assistant: false,           // Nova Assistant on/off — off by default; turn it on with .assistant on
   pluginsEnabled: true,       // false: no plugins load at startup and .install is refused; turning it back on after starting off needs a restart
 
   channelLink: '',            // your WhatsApp channel link, for .tochannelstatus

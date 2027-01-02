@@ -4,7 +4,7 @@
 
 # NOVA — WhatsApp Bot
 
-668 commands. Pair, paste your Session ID, start.
+669 commands. Pair, paste your Session ID, start.
 
 [![Get Session ID](https://img.shields.io/badge/Get%20Session%20ID-10B981?style=for-the-badge)](https://novapair.duckdns.org)
 [![Download NOVA](https://img.shields.io/badge/Download%20NOVA-111827?style=for-the-badge)](https://github.com/Venomtechwrld/NOVA)
