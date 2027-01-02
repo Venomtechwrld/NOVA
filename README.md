@@ -4,7 +4,7 @@
 
 # NOVA — WhatsApp Bot
 
-751 commands. Pair, paste your Session ID, start.
+668 commands. Pair, paste your Session ID, start.
 
 [![Get Session ID](https://img.shields.io/badge/Get%20Session%20ID-10B981?style=for-the-badge)](https://novapair.duckdns.org)
 [![Download NOVA](https://img.shields.io/badge/Download%20NOVA-111827?style=for-the-badge)](https://github.com/Venomtechwrld/NOVA)
@@ -79,8 +79,8 @@ Nova called directly, in public mode too.
   for the group and Nova replies automatically, with text or media.
   `.filter contains` and `.filter all` widen where it fires;
   `.filters`, `.delfilter` and `.filteroff` manage them.
-- **Anti-delete and anti-edit** — on automatically everywhere:
-  groups, status, channels and private chats. Deleted and edited
+- **Anti-delete and anti-edit** — on automatically where Nova is
+  active: groups, status, channels and private chats. Deleted and edited
   messages go to the owner private chat only, resent exactly as
   they were sent, with who sent, deleted or edited them and where.
   `.deleted` sends the deleted message itself, any type, and
@@ -102,14 +102,40 @@ Nova called directly, in public mode too.
   it, then reply to any message with `.stickerreact`.
 - **Media** — download songs, videos and pictures, convert between
   formats, and edit audio, video and images.
-- **AI and tools** — ask questions, translate, search, calculate,
-  and hundreds of everyday tools in `.menu`.
+- **AI and tools** — one `.ai` command for questions, plus writing,
+  code help, image creation and editing, image reading, speech,
+  transcription, a short melody and a short animated video.
+  Translate, search, calculate, and hundreds of everyday tools
+  are in `.menu`.
 - **Your account and channel** — profile, privacy, status and
-  channel commands, broadcast, and chat lists.
-- **Owner control** — public or private mode (`.mode`), sudo users
-  (`.addsudo`, `.removesudo`, `.sudo`), and settings for every
-  feature. The number set as `ownerNumber` in `config.js` controls
-  Nova, even if the connected session is a different number.
+  channel commands and broadcast lists.
+- **Owner control** — `.mode` manages Nova mode: `.mode public`
+  is public mode, `.mode private` is private mode, `.mode dm`
+  is private chat mode, `.mode group` is group mode, and
+  `.mode here`, `.mode add`, `.mode remove` and `.mode list`
+  manage specific chats and groups. Sudo users
+  are managed with `.addsudo`, `.removesudo` and `.sudo`; `.sudo`
+  shows the list in the current chat. The
+  number set as `ownerNumber` in `config.js` controls Nova, even
+  if the connected session is a different number.
+- **Auto bio** — `.autobio on` updates the WhatsApp bio every
+  minute when it changes. `.autobio your template` sets the words
+  and turns it on. Placeholders: `{time}`, `{date}`, `{day}`,
+  `{bot}`, `{owner}`, `{uptime}` and `{commands}`. `.autobio off`
+  stops it and restores the previous bio when Nova saved it.
+- **Completely free** — there is no premium command and no
+  command limit.
+- **Owner settings** — `.settings` shows mode, prefixes, chatbot,
+  auto settings, anti-bug, command reactions, language and timezone.
+  `.autotyping` shows typing; `.recordingmode` shows recording instead.
+  `.autoviewstatus` views statuses automatically. There is no all-chat
+  broadcast command; use `.announce` in a group or `.sendtolist`
+  for a named broadcast list.
+- **Anti-bug** — on by default. `.antibug`, `.antibug on` and
+  `.antibug off` manage it. A bug message in private chat blocks
+  the sender and clears that chat; in a group, that group chat is
+  cleared from the bot account. The owner gets a private notice
+  without the bug payload.
 - **Plugins** — add new commands later with `.install <link>`, and
   delete one with `.delplugin <name>`. Only install plugins you
   trust. Guide: [docs/PLUGINS.md](docs/PLUGINS.md)

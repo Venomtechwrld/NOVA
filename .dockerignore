@@ -1,9 +1,25 @@
 .env
+.env.*
+!.env.example
 session/
-data/*.json
-data/menu-picture.jpg
+# Runtime state never enters the image: settings and pairings are
+# the owner's, created on first run (or mounted as a volume).
+data/settings.json
+data/runtime-settings.json
+data/plugins.json
+data/vvpair/
+data/menu-picture.*
+data/*
+!data/.gitkeep
+# Installed single-file plugins stay out; plugins/_example/ ships.
+plugins/*.js
 node_modules/
+package-lock.json
 test/
 scripts/
 *.log
 *.zip
+.nova-update/
+.nova-updating
+*.nova-new
+index.js.before-update

@@ -1,11 +1,25 @@
 node_modules/
+# No package-lock.json ships: a shipped lock stopped sharp
+# installing on some panels, so installs resolve fresh.
+package-lock.json
 .env
+.env.*
+!.env.example
 session/
-data/*.json
-data/menu-picture.*
+# Runtime state: settings, plugin state, vvpair auth, menu picture.
+# Only the placeholder is tracked so the folder exists on install.
+data/*
 !data/.gitkeep
+# Installed plugins are the owner's, never part of a release.
+# The bundled example stays.
+plugins/*
+!plugins/_example/
+!plugins/_example/**
 *.log
 *.zip
 .nova-update/
+.nova-updating
 *.nova-new
 index.js.before-update
+# config.js is NOT ignored: it ships as the public template with
+# empty secrets, and the owner's copy is preserved by updates.

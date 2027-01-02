@@ -24,7 +24,11 @@ module.exports = {
   sudoNumbers: [],            // extra trusted numbers
 
   prefixes: ['.'],            // default '.' only — add more, e.g. ['.', '!', '#']; add 'none' for no prefix too, e.g. ['.', '!', '#', 'none'] or ['none']
-  mode: 'public',             // public or private
+  mode: 'public',             // public: everyone can use Nova; private: owner only — change with .mode private / .mode public
+  activeScope: 'all',         // all, private, groups or specific — change with .mode
+  allowedChats: [],           // specific chats/groups Nova may work in, added with .mode add
+  excludedChats: [],          // chats/groups Nova stays silent in
+  antiBug: true,              // automatically delete bug messages and clear that chat (.antibug)
   language: 'en',             // stored only for now — replies stay in English
   timezone: 'UTC',
   welcomeMessage: 'Welcome @user to @group.',
@@ -32,6 +36,7 @@ module.exports = {
 
   autoRead: false,
   autoTyping: false,
+  recordingMode: false,       // true: show recording before voice/audio replies (.recordingmode on/off)
   autoReact: false,
   commandReact: true,   // slow commands react ⏳ while working, then ✅ done / ❌ error — .cmdreact on/off
   autoStatusView: false,
@@ -45,13 +50,17 @@ module.exports = {
   ownerMentionText: '',        // text sent when the owner is mentioned (.mention -text)
   antiCall: false,
   pmBlocker: false,
+  autoBio: false,             // true: update the WhatsApp bio automatically (.autobio on/off)
+  autoBioTemplate: '',        // empty uses "{bot} • {time} • {owner}"; placeholders: {time} {date} {day} {bot} {owner} {uptime} {commands}
   chatbot: false,             // chat replies on/off by default — even on, Nova chats only when called directly, mentioned, or replying to Nova's question (.chatbot on/off per chat)
   guide: true,                // Siri tasks: call Nova directly — "Nova play a song", "Hey Nova ...", "Hi Nova ..."
   pluginsEnabled: true,       // false: no plugins load at startup and .install is refused; turning it back on after starting off needs a restart
 
   channelLink: '',            // your WhatsApp channel link, for .tochannelstatus
+  banCheckerApiKey: '',       // your Ban Checker API key for .cban (ban check) — paste your own key here, or set BAN_CHECKER_API_KEY where Nova runs; leave empty and ban check stays off
   acrAccessKey: '',           // optional, for .shazam song identification
   acrAccessSecret: '',        // optional, for .shazam song identification
+  auddApiToken: '',           // optional, AudD token for .shazam fallback — paste your own, or set AUDD_API_TOKEN where Nova runs; leave empty if you do not use it
 
   telegramBotToken: '',       // optional own token for .tgstickers — leave empty to use the standard one
   stickerPack: 'NOVA',        // sticker pack name — write your own, or rename the bot and it follows (max 100 characters, longer is cut)
