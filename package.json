@@ -1,6 +1,6 @@
 {
   "name": "nova-whatsapp-bot",
-  "version": "1.3.2",
+  "version": "1.3.3",
   "releaseDate": "2027-01-02",
   "description": "NOVA WhatsApp Bot by VENOM TECH WRLD",
   "main": "index.js",
